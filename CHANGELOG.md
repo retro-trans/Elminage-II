@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.8.5 (2026-12-18, release)
+- Published release: the heap fix below plus the 0.8.4 monster names. Upgrade patch from v0.8.3.
+- Crash or hang when the title screen is left idle and the opening movie starts again (GitHub issue #2:
+  PPSSPP "Invalid Memory Access, Write Word at 0000000c, PC 0893d530", a hang with "ignore bad memory").
+  The patch grows the module and takes the same amount from the game's 15 MB heap (patches.shrink_heap),
+  measured only at the title and in the opening scenes. The movie player (PlayMovie 0x0893D4EC) needs about
+  4.2 MB of heap on top of the title's: 14400 KB on the first play, 14468 KB on every replay from the idle
+  title. 0.8.0-0.8.3 grew the module by 896 KB and left a 14464 KB heap, so the second play's allocation
+  failed. Every released build so far has this bug.
+- The module now grows by 512 KB instead of 896 KB: the code cave reservation is 64 KB instead of 256 KB
+  (29 KB used) and the chapter script buffer 448 KB instead of 640 KB (largest chapter SCD19 418 KB). The
+  heap is 14848 KB, 380 KB above the movie's peak, and the build stops if the heap would fall below the
+  peak plus 256 KB.
+- Checked in PPSSPP (fresh boot of 0.8.5, no save, one button press, then idle for 16 minutes): six plays of
+  the opening movie, each followed by the title menu; heap peak 14468 KB on every replay (no growth between
+  cycles). 0.8.4 hung on black at the second play in the same test.
+- Checked in PPSSPP: all 19 story chapters loaded through the game's own loader (0x0888301C) into the smaller
+  buffer match the built files byte for byte; SCD19 is the largest. The new-game opening also plays as before.
+- tools/call_func.py: the return breakpoint moved to 0x08FF8000 (the old address is now in the chapter buffer).
+- Real hardware: same memory layout as PPSSPP, so the same fix applies; not tested on a PSP.
+- Savestates from 0.8.4 and earlier cannot be hot-patched to this build (the chapter buffer moved).
+
+## 0.8.4 (2026-12-04, test build, not a release)
+- Monster names cut short: "Chimra" (Chimera), "Mizuti" (Mizuchi) and "D. Knight" (Death Knight) on the
+  status screen of a summoned monster and wherever the game shows the name from the monster table. The CSV
+  budget is the longest Japanese cell of a column, but the MONSTER tables are transposed (a column per
+  monster), so the name's budget was that monster's own Japanese name (6 bytes for キメラ). The parser
+  0x088DBF90 stores the name at record +0x00 and the nickname at +0x19, the next field is +0x32: 24 bytes
+  of text each. tools/extract_csv.py FIELD_BYTES raises the name and nickname rows of MONSTER1-3 to 24;
+  the three names now match the bestiary data, monster lore and script. No other monster name was shortened.
+- Checked in RAM after a fresh boot of 0.8.4 (the monster tables load at boot): name and nickname fields
+  hold "Chimera", "Mizuchi" and "Death Knight" whole, each ending inside its own field. Not checked on the
+  summon status screen itself.
+
 ## 0.8.3 (2026-11-24, release)
 - Published release: the 0.8.2 fixes below plus the title logo. Upgrade patch from v0.8.1.
 - Title logo (ANIME/GR01_10303.GIM): the subtitle 双生の女神と運命の大地 now reads "The Twin Goddesses & the

@@ -44,294 +44,294 @@
  {
   "id": "MONSTER3.CSV:6:4",
   "en": "Godshade Ildraha",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:5",
   "en": "Godshade Ashtel",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:6",
   "en": "Godshade Rogera",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:7",
   "en": "Godshade Void",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:8",
   "en": "Godshade Naru",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:9",
   "en": "Godshade Dehain",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:10",
   "en": "Godshade Orses",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:11",
   "en": "Godshade Sarijana",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:12",
   "en": "Godshade Semnadoc",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:13",
   "en": "Godshade Sinhanicol",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:14",
   "en": "Abi",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:15",
   "en": "Director Archelon",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:16",
   "en": "Donnelkral",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:17",
   "en": "Escapra",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:18",
   "en": "Nonhared",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:19",
   "en": "B.R. Mistress",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:20",
   "en": "Zeshrom",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:21",
   "en": "Urna",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:22",
   "en": "Donnelkral",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:23",
   "en": "Escapra",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:24",
   "en": "Nonhared",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:25",
   "en": "B.R. Mistress",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:26",
   "en": "Zeshrom",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:27",
   "en": "Urna-Zefkaka",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:28",
   "en": "New Land Urnas Rade",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:29",
   "en": "Omshokopo",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:30",
   "en": "Radrecht",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:31",
   "en": "Shirinmorin",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:32",
   "en": "Raizam",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:33",
   "en": "Wind Omsis",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:34",
   "en": "Fire Rades",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:35",
   "en": "Aqua Shirins",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:36",
   "en": "Earth Raizas",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:37",
   "en": "Wind Omsis",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:38",
   "en": "Fire Rades",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:39",
   "en": "Aqua Shirins",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:40",
   "en": "Earth Raizas",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:41",
   "en": "Doppelganger",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:42",
   "en": "Nambino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:43",
   "en": "Rombino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:44",
   "en": "Wisdom Demon Beldoll",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:45",
   "en": "Big Vanbat",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -345,70 +345,70 @@
  {
   "id": "MONSTER3.CSV:6:47",
   "en": "Outer Demon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:48",
   "en": "Angelo",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:49",
   "en": "Old Lord Branet",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:50",
   "en": "Spirit Lord Branet",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:51",
   "en": "Spirit Lady Eril",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:52",
   "en": "Underworld Gt.",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:53",
   "en": "Miyuki",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:54",
   "en": "General Winter",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:55",
   "en": "Captain Wanelly",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:56",
   "en": "Dodo King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -422,70 +422,70 @@
  {
   "id": "MONSTER3.CSV:6:58",
   "en": "Prof. Scheherazade",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:59",
   "en": "Head of Yr McMahon",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:60",
   "en": "Sp. Advisor Kamikaze",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:61",
   "en": "Principal",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:62",
   "en": "Bd. Chair",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:63",
   "en": "Dth.Tentacle",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:64",
   "en": "Goblin Prince",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:65",
   "en": "Undead Ogre",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:66",
   "en": "Undead Goblin",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:67",
   "en": "Undead Kobold",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -499,476 +499,476 @@
  {
   "id": "MONSTER3.CSV:6:69",
   "en": "Silent Beast",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:70",
   "en": "Lunatic Demon",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:71",
   "en": "Lukoje",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:72",
   "en": "Animacie",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:73",
   "en": "Espel-Dex",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:74",
   "en": "Samanbeia",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:75",
   "en": "Berry Dromea",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:76",
   "en": "Emperor Harold",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:77",
   "en": "Apasha, the Abyss",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:78",
   "en": "Ixgoil",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:79",
   "en": "Dantarius",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:80",
   "en": "Princess Harz",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:81",
   "en": "Anti-World",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:82",
   "en": "Nyoppurin",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:83",
   "en": "Ira",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:84",
   "en": "Dalisiamarte",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:85",
   "en": "Light Fiend",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:86",
   "en": "Proto Regiem",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:87",
   "en": "Ordmystica",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:88",
   "en": "Dina",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:89",
   "en": "Potrif",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:90",
   "en": "Meraden",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:91",
   "en": "Wemlicht",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:92",
   "en": "Shining Tusk",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:93",
   "en": "Entropha",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:94",
   "en": "Berte",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:95",
   "en": "Rosetta",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:96",
   "en": "Costo",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:97",
   "en": "Saines",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:98",
   "en": "Sigret",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:99",
   "en": "Ragnastia",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:100",
   "en": "Miria",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:101",
   "en": "Rondelgius",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:102",
   "en": "Haleorat",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:103",
   "en": "Lord Volms",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:104",
   "en": "Lunea",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:105",
   "en": "Leafa",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:106",
   "en": "Armitt",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:107",
   "en": "Benef",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:108",
   "en": "Super Benef",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:109",
   "en": "Muse",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:110",
   "en": "Super Muse",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:111",
   "en": "Bilente",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:112",
   "en": "Walmitt",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:113",
   "en": "Tarmeet",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:114",
   "en": "Gary",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:115",
   "en": "Tris",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:116",
   "en": "Jera",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:117",
   "en": "Jeratan",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:118",
   "en": "Garian",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:119",
   "en": "Quasimon",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:120",
   "en": "Kine",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:121",
   "en": "Namina",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:122",
   "en": "Caron",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:123",
   "en": "Mersenne",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:124",
   "en": "Prof. Harmoni",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:125",
   "en": "Prof. Warmoni",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:126",
   "en": "Soara",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:127",
   "en": "Nambino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:128",
   "en": "Rombino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:6:129",
   "en": "Analis",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:130",
   "en": "Mirco Lenzer",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:131",
   "en": "Gurtia",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:132",
   "en": "Hess",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:133",
   "en": "Zephal",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:134",
   "en": "Elpina",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:135",
   "en": "Zapper",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:6:136",
   "en": "Raizam-1",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -982,7 +982,7 @@
  {
   "id": "MONSTER3.CSV:6:151",
   "en": "Double-byte text",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -1003,294 +1003,294 @@
  {
   "id": "MONSTER3.CSV:7:4",
   "en": "Shadow of Ildraha",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:5",
   "en": "Shadow of Ashtel",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:6",
   "en": "Shadow of Rogera",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:7",
   "en": "Shadow of Void",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:8",
   "en": "Shadow of Naru",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:9",
   "en": "Shadow of Dehain",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:10",
   "en": "Memory of Orses",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:11",
   "en": "Memory of Sarijana",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:12",
   "en": "Memory of Semnadoc",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:13",
   "en": "Memory of Sinhanicol",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:14",
   "en": "Abi",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:15",
   "en": "Director Archelon",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:16",
   "en": "Donnelkral",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:17",
   "en": "Escapra",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:18",
   "en": "Nonhared",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:19",
   "en": "B.R. Mistress",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:20",
   "en": "Zeshrom",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:21",
   "en": "Urna",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:22",
   "en": "Donnelkral",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:23",
   "en": "Escapra",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:24",
   "en": "Nonhared",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:25",
   "en": "B.R. Mistress",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:26",
   "en": "Zeshrom",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:27",
   "en": "Urna-Zefkaka",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:28",
   "en": "New Land Urna",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:29",
   "en": "Omshokopo",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:30",
   "en": "Radrecht",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:31",
   "en": "Shirinmorin",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:32",
   "en": "Raizam",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:33",
   "en": "Wind Omsis",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:34",
   "en": "Fire Rades",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:35",
   "en": "Aqua Shirins",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:36",
   "en": "Earth Raizas",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:37",
   "en": "Wind Omsis",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:38",
   "en": "Fire Rades",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:39",
   "en": "Aqua Shirins",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:40",
   "en": "Earth Raizas",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:41",
   "en": "Doppelganger",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:42",
   "en": "Nambino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:43",
   "en": "Rombino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:44",
   "en": "Wisdom Demon Beldoll",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:45",
   "en": "Big Vanbat",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -1304,70 +1304,70 @@
  {
   "id": "MONSTER3.CSV:7:47",
   "en": "Outer Demon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:48",
   "en": "Angelo",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:49",
   "en": "Old Lord Branet",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:50",
   "en": "Spirit Lord Branet",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:51",
   "en": "Spirit Lady Eril",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:52",
   "en": "Underworld Gt.",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:53",
   "en": "Miyuki",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:54",
   "en": "General Winter",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:55",
   "en": "Captain Wanelly",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:56",
   "en": "Dodo King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -1381,70 +1381,70 @@
  {
   "id": "MONSTER3.CSV:7:58",
   "en": "Prof. Scheherazade",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:59",
   "en": "Prof. McMahon",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:60",
   "en": "Prof. Kamikaze",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:61",
   "en": "Principal",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:62",
   "en": "Bd. Chair",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:63",
   "en": "D. Tentacle",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:64",
   "en": "Montana",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:65",
   "en": "Bohinyob",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:66",
   "en": "Ubogenya",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:67",
   "en": "Babis",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -1458,476 +1458,476 @@
  {
   "id": "MONSTER3.CSV:7:69",
   "en": "Silent Beast",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:70",
   "en": "Lunatic Demon",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:71",
   "en": "Lukoje",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:72",
   "en": "Animacie",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:73",
   "en": "Espel-Dex",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:74",
   "en": "Samanbeia",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:75",
   "en": "Berry Dromea",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:76",
   "en": "Emperor Harold",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:77",
   "en": "Apasha, the Abyss",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:78",
   "en": "Ixgoil",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:79",
   "en": "Dantarius",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:80",
   "en": "Princess Harz",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:81",
   "en": "Anti-World",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:82",
   "en": "Nyoppurin",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:83",
   "en": "Ira",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:84",
   "en": "Dalisiamarte",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:85",
   "en": "Light Fiend",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:86",
   "en": "Proto Regiem",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:87",
   "en": "Ordmystica",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:88",
   "en": "Dina",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:89",
   "en": "Potrif",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:90",
   "en": "Meraden",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:91",
   "en": "Wemlicht",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:92",
   "en": "Shining Tusk",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:93",
   "en": "Entropha",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:94",
   "en": "Berte",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:95",
   "en": "Rosetta",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:96",
   "en": "Costo",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:97",
   "en": "Saines",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:98",
   "en": "Sigret",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:99",
   "en": "Ragnastia",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:100",
   "en": "Miria",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:101",
   "en": "Rondelgius",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:102",
   "en": "Haleorat",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:103",
   "en": "Lord Volms",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:104",
   "en": "Lunea",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:105",
   "en": "Leafa",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:106",
   "en": "Armitt",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:107",
   "en": "Benef",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:108",
   "en": "Super Benef",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:109",
   "en": "Muse",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:110",
   "en": "Super Muse",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:111",
   "en": "Bilente",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:112",
   "en": "Walmitt",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:113",
   "en": "Tarmeet",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:114",
   "en": "Gary",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:115",
   "en": "Tris",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:116",
   "en": "Jera",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:117",
   "en": "Jeratan",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:118",
   "en": "Garian",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:119",
   "en": "Quasimon",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:120",
   "en": "Kine",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:121",
   "en": "Namina",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:122",
   "en": "Caron",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:123",
   "en": "Mersenne",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:124",
   "en": "Prof. Harmoni",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:125",
   "en": "Prof. Warmoni",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:126",
   "en": "Soara",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:127",
   "en": "Nambino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:128",
   "en": "Rombino",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER3.CSV:7:129",
   "en": "Analis",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:130",
   "en": "Mirco",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:131",
   "en": "Gurtia",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:132",
   "en": "Hess",
-  "max": 4,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:133",
   "en": "Zephal",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:134",
   "en": "Elpina",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:135",
   "en": "Zapper",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER3.CSV:7:136",
   "en": "Raizam-1",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -1941,7 +1941,7 @@
  {
   "id": "MONSTER3.CSV:7:151",
   "en": "Double-byte text",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },

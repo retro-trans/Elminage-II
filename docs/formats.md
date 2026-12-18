@@ -54,7 +54,11 @@ Always run Python with `PYTHONUTF8=1`, because the system codepage is GBK.
   - Half-width advance is at 0x088F10D8 (`lw v1,0x14(s5); b next; addu s3,s3,v1`). Hook: `j vwf_half; nop`.
     Apply only when font[0x14]==10, the same rule as in Elminage III.
 - The message window advance hooks still need to be located inside 0x08884E20. In Elminage III they are at +0x340 and +0x34C.
-- `tools/eboot.py`: the code cave starts at 0x08FE8D00, which is the end of memsz.
+- `tools/eboot.py`: the code cave starts at 0x08FE8D00, which is the end of memsz. Everything the patch adds
+  to the module (cave 64 KB + chapter script buffer 448 KB = 512 KB) is taken from the game's 15 MB heap
+  (patches.shrink_heap). The opening movie replayed from the idle title needs a 14468 KB heap; 0.8.0-0.8.3
+  grew the module by 896 KB, left 14464 KB and crashed there (GitHub issue #2). The build now stops if the
+  heap falls below that peak + 256 KB.
 
 ## Name entry editor
 - State *(u32 *)0x08B8AC80: +8 text as 2-byte cells (0x100 bytes), +0x1C7A max cells, +0x1C7C cursor,

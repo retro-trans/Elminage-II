@@ -6,7 +6,7 @@ import os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ppsspp_dbg import Emu
 HALT = 0x0887E22C
-RET = 0x09035000          # zero-filled cave tail (never executed by the game)
+RET = 0x08FF8000          # zero-filled cave tail (never executed by the game); the chapter buffer starts at 0x08FF8D00
 def call(func, args, halt=HALT, timeout=30):
     with Emu() as e:
         e.bp_clear()

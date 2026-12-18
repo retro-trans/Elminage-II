@@ -21,7 +21,9 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SRC = os.path.join(ROOT, 'work', 'source', 'EBOOT.elf')
 BASE = 0x08804000
 CAVE = 0x08FE8D00          # = memsz end (0x08FE8D00), 0x100 aligned
-CAVE_SIZE = 0x40000        # 256 KB: code, tables, buffers, relocated EBOOT strings
+CAVE_SIZE = 0x10000        # 64 KB: code, tables, relocated EBOOT strings (0.8.4: about 29 KB used).
+                           # Every KB here comes out of the game's heap (patches.shrink_heap), which the
+                           # movie player needs: keep it small. Was 256 KB up to 0.8.3 (issue #2).
 BSS = CAVE + CAVE_SIZE     # zero-filled buffers after the cave: in memsz only, not in the file
 
 

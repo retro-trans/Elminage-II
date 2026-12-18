@@ -11,6 +11,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 HEAP_KB = 0x0894A2EC        # sce_newlib_heap_kb_size (15360 = 15 MB, allocated at boot by _sbrk 0x08804664)
 ORIG_MEMSZ_END = 0x08FE8D00
+# Heap peak: the opening movie replayed from the idle title (PlayMovie 0x0893D4EC, ~4.2 MB of buffers on top
+# of the title's ~10.0 MB) needs 14468 KB. 0.8.0-0.8.3 left a 14464 KB heap, so the second play's
+# allocation failed and the game crashed (write to 0x0000000C) or hung (GitHub issue #2).
+MOVIE_PEAK_KB = 14468
+HEAP_MARGIN_KB = 256
 
 
 def no_install(eb):
@@ -29,16 +34,22 @@ def no_install(eb):
 def shrink_heap(eb):
     """The game reserves a fixed 15 MB newlib heap right after the module, which leaves no user
     memory for a larger module (a 640 KB bss growth alone stops the boot). Heap use measured in the
-    original game: 9.95 MB at the title, 10.01 MB in the opening (pools are allocated once), so the
-    heap is reduced by exactly the module growth, rounded up to 64 KB.
+    original game: 9.95 MB at the title, 10.01 MB in the opening (pools are allocated once), but the
+    opening movie replayed from the idle title peaks at 14468 KB (MOVIE_PEAK_KB). The heap is reduced
+    by exactly the module growth, rounded up to 64 KB, and the build stops if that leaves less than
+    the movie peak plus HEAP_MARGIN_KB.
     REAL HARDWARE: same memory layout as PPSSPP; re-measure heap peak in dungeons/battles."""
     end = max(eb.cave_ptr, eb.bss_ptr)
     grow = max(0, end - ORIG_MEMSZ_END)
     grow_kb = ((grow + 0xFFFF) & ~0xFFFF) // 1024
     kb = eb.u32(HEAP_KB)
     assert kb == 15360, kb
+    if kb - grow_kb < MOVIE_PEAK_KB + HEAP_MARGIN_KB:
+        raise MemoryError('heap %d KB < movie peak %d KB + margin %d KB: module grows by %d KB'
+                          % (kb - grow_kb, MOVIE_PEAK_KB, HEAP_MARGIN_KB, grow_kb))
     eb.w32(HEAP_KB, kb - grow_kb)
-    print('  heap: %d KB -> %d KB (module grows by %d KB)' % (kb, kb - grow_kb, grow // 1024))
+    print('  heap: %d KB -> %d KB (module grows by %d KB, %d KB above the movie peak)'
+          % (kb, kb - grow_kb, grow // 1024, kb - grow_kb - MOVIE_PEAK_KB))
 
 
 def csv_text(eb):

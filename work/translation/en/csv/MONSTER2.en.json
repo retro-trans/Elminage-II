@@ -44,238 +44,238 @@
  {
   "id": "MONSTER2.CSV:6:4",
   "en": "Wyvern",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:5",
   "en": "Copper Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:6",
   "en": "Green Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:7",
   "en": "Both Heads",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:8",
   "en": "Red Dragon",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:9",
   "en": "Poison Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:10",
   "en": "Hydra",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:11",
   "en": "Grannada",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:12",
   "en": "Scaly Halo",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:13",
   "en": "Rootless Tail",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:14",
   "en": "Amphisbaena",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:15",
   "en": "Gold Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:16",
   "en": "Elemental Wieg",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:17",
   "en": "Emerald Dragon",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:18",
   "en": "Dras Gloria",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:19",
   "en": "Fighter",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:20",
   "en": "Ronin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:21",
   "en": "Elven Knight",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:22",
   "en": "Berserker",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:23",
   "en": "Crusader",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:24",
   "en": "Gladiator",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:25",
   "en": "Fandebu",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:26",
   "en": "Hell Rider",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:27",
   "en": "Avenger",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:28",
   "en": "Daimyo",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:29",
   "en": "Dark Lord",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:30",
   "en": "Maharaja Knight",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:31",
   "en": "Lady Smash",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:32",
   "en": "Hatamoto",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:33",
   "en": "Kurushu Knight",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:34",
   "en": "Dragon Lord",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:35",
   "en": "Mifune",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:36",
   "en": "Mage",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:37",
   "en": "Alchemist",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -296,14 +296,14 @@
  {
   "id": "MONSTER2.CSV:6:40",
   "en": "Witch",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:41",
   "en": "Bard",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -324,28 +324,28 @@
  {
   "id": "MONSTER2.CSV:6:44",
   "en": "High Sorceress",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:45",
   "en": "High Alchemy",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:46",
   "en": "Snail Lich",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:47",
   "en": "Picnicker",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -366,462 +366,462 @@
  {
   "id": "MONSTER2.CSV:6:50",
   "en": "Master Mage",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:51",
   "en": "Master Alchemist",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:52",
   "en": "Chanter Reed",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:53",
   "en": "Arch Summoner",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:54",
   "en": "Joker",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:55",
   "en": "Sarijany",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:56",
   "en": "Priest",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:57",
   "en": "Lesser Maid",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:58",
   "en": "Bishop",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:59",
   "en": "Valkyrie",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:60",
   "en": "Priestess",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:61",
   "en": "Greater Maid",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:62",
   "en": "High Bishop",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:63",
   "en": "Missionary",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:64",
   "en": "Unholy Chapel",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:65",
   "en": "Kannagi",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:66",
   "en": "Master Priest",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:67",
   "en": "Arch Maid",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:68",
   "en": "Master Bishop",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:69",
   "en": "Onmyoji",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:70",
   "en": "Master Valkyrie",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:71",
   "en": "Soul Slave",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:72",
   "en": "Thief",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:73",
   "en": "Ranger",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:74",
   "en": "Genin",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:75",
   "en": "Rogue",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:76",
   "en": "Forest Guard",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:77",
   "en": "Kunoichi",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:78",
   "en": "Lucky Star",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:79",
   "en": "Arob",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:80",
   "en": "Shooting Moon",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:81",
   "en": "High Ninja",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:82",
   "en": "Beauty",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:83",
   "en": "Kagerou",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:84",
   "en": "Arc Launcher",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:85",
   "en": "Summer",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:86",
   "en": "Goblin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:87",
   "en": "Kobold",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:88",
   "en": "Orc",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:89",
   "en": "Skunk Girl",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:90",
   "en": "Taranti",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:91",
   "en": "Ogre",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:92",
   "en": "Lizardman",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:93",
   "en": "Centaur",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:94",
   "en": "Kobold King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:95",
   "en": "Orc King",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:96",
   "en": "Lizard King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:97",
   "en": "Mermaid",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:98",
   "en": "Ogre Knight",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:99",
   "en": "Redcap",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:100",
   "en": "Tiger Lady",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:101",
   "en": "Goblin Magician",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:102",
   "en": "Mermaid Queen",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:103",
   "en": "Raver Lord",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:104",
   "en": "Troll",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:105",
   "en": "Ettin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:106",
   "en": "Minotaur",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:107",
   "en": "Fire Giant",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:108",
   "en": "Cyclops",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:109",
   "en": "Frost Giant",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:110",
   "en": "Cacus",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:111",
   "en": "Sedna",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:112",
   "en": "Poison Giant",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:113",
   "en": "Cosplay Priest",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:6:114",
   "en": "Flatwoods",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:6:115",
   "en": "Tumasio",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -835,7 +835,7 @@
  {
   "id": "MONSTER2.CSV:6:122",
   "en": "Double-byte text",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },
@@ -856,238 +856,238 @@
  {
   "id": "MONSTER2.CSV:7:4",
   "en": "Wyvern",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:5",
   "en": "Copper Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:6",
   "en": "Green Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:7",
   "en": "Both Heads",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:8",
   "en": "Red Dragon",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:9",
   "en": "Poison Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:10",
   "en": "Hydra",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:11",
   "en": "Grannada",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:12",
   "en": "Scaly Halo",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:13",
   "en": "Rootless Tail",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:14",
   "en": "Amphisbaena",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:15",
   "en": "Gold Dragon",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:16",
   "en": "Elemental Wieg",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:17",
   "en": "Emerald Dragon",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:18",
   "en": "Dras Gloria",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:19",
   "en": "Fighter",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:20",
   "en": "Ronin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:21",
   "en": "Elven Knight",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:22",
   "en": "Berserker",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:23",
   "en": "Crusader",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:24",
   "en": "Gladiator",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:25",
   "en": "Fandebu",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:26",
   "en": "Hell Rider",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:27",
   "en": "Avenger",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:28",
   "en": "Daimyo",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:29",
   "en": "Dark Lord",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:30",
   "en": "Maharaja Knight",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:31",
   "en": "Lady Smash",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:32",
   "en": "Hatamoto",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:33",
   "en": "Kurushu Knight",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:34",
   "en": "Dragon Lord",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:35",
   "en": "Mifune",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:36",
   "en": "Mage",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:37",
   "en": "Alchemist",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -1108,14 +1108,14 @@
  {
   "id": "MONSTER2.CSV:7:40",
   "en": "Witch",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:41",
   "en": "Bard",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -1136,28 +1136,28 @@
  {
   "id": "MONSTER2.CSV:7:44",
   "en": "High Sorceress",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:45",
   "en": "High Alchemy",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:46",
   "en": "Snail Lich",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:47",
   "en": "Picnicker",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -1178,462 +1178,462 @@
  {
   "id": "MONSTER2.CSV:7:50",
   "en": "Master Mage",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:51",
   "en": "Master Alchemist",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:52",
   "en": "Chanter Reed",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:53",
   "en": "Arch Summoner",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:54",
   "en": "Joker",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:55",
   "en": "Sarijany",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:56",
   "en": "Priest",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:57",
   "en": "Lesser Maid",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:58",
   "en": "Bishop",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:59",
   "en": "Valkyrie",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:60",
   "en": "Priestess",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:61",
   "en": "Greater Maid",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:62",
   "en": "High Bishop",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:63",
   "en": "Missionary",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:64",
   "en": "Unholy Chapel",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:65",
   "en": "Kannagi",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:66",
   "en": "Master Priest",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:67",
   "en": "Arch Maid",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:68",
   "en": "Master Bishop",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:69",
   "en": "Onmyoji",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:70",
   "en": "Master Valkyrie",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:71",
   "en": "Soul Slave",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:72",
   "en": "Thief",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:73",
   "en": "Ranger",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:74",
   "en": "Genin",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:75",
   "en": "Rogue",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:76",
   "en": "Forest Guard",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:77",
   "en": "Kunoichi",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:78",
   "en": "Lucky Star",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:79",
   "en": "Arob",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:80",
   "en": "Shooting Moon",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:81",
   "en": "High Ninja",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:82",
   "en": "Beauty",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:83",
   "en": "Kagerou",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:84",
   "en": "Arc Launcher",
-  "max": 16,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:85",
   "en": "Summer",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:86",
   "en": "Goblin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:87",
   "en": "Kobold",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:88",
   "en": "Orc",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:89",
   "en": "Skunk Girl",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:90",
   "en": "Taranti",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:91",
   "en": "Ogre",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:92",
   "en": "Lizardman",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:93",
   "en": "Centaur",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:94",
   "en": "Kobold King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:95",
   "en": "Orc King",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:96",
   "en": "Lizard King",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:97",
   "en": "Mermaid",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:98",
   "en": "Ogre Knight",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:99",
   "en": "Redcap",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:100",
   "en": "Tiger Lady",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:101",
   "en": "Goblin Magician",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:102",
   "en": "Mermaid Queen",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:103",
   "en": "Raver Lord",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:104",
   "en": "Troll",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:105",
   "en": "Ettin",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:106",
   "en": "Minotaur",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:107",
   "en": "Fire Giant",
-  "max": 22,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:108",
   "en": "Cyclops",
-  "max": 12,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:109",
   "en": "Frost Giant",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:110",
   "en": "Cacus",
-  "max": 8,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:111",
   "en": "Sedna",
-  "max": 6,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:112",
   "en": "Poison Giant",
-  "max": 20,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:113",
   "en": "Cosplay Priest",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
  {
   "id": "MONSTER2.CSV:7:114",
   "en": "Flatwoods",
-  "max": 14,
+  "max": 24,
   "used": true,
   "status": "new"
  },
  {
   "id": "MONSTER2.CSV:7:115",
   "en": "Tumasio",
-  "max": 10,
+  "max": 24,
   "used": true,
   "status": "elm3"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "MONSTER2.CSV:7:122",
   "en": "Double-byte text",
-  "max": 18,
+  "max": 24,
   "used": true,
   "status": "new"
  },

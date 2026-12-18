@@ -45,8 +45,9 @@ python tools/trace_ops.py 40 --press    # 40 VM events, pressing Circle while id
 | 0x088F062C | Memory Stick data-install mount check (patched: always read from disc) |
 | 0x088DF578 | CSV cell copy (patched: 0x1F/0x1E/0x1D -> , " LF) |
 | 0x0894A2EC | `sce_newlib_heap_kb_size` = 15360 (patched down by the module growth) |
-| 0x08B66D30 / 34 / 38 | newlib sbrk: current break / heap base / heap end — heap use 9.95 MB at title, 10.01 MB in the opening |
-| 0x08FE8D00 | code cave start (= original memsz end); bss after cave + 0x40000 |
+| 0x08B66D30 / 34 / 38 | newlib sbrk: current break / heap base / heap end — heap use 9.95 MB at title, 10.01 MB in the opening, **14468 KB peak when the opening movie replays from the idle title** |
+| 0x0893D4EC | PlayMovie (counter 0x08FD15F8 counts the plays); loadModuleVideo 0x0893C45C loads AV modules 0x300 / 0x303 |
+| 0x08FE8D00 | code cave start (= original memsz end); bss after cave + 0x10000 (0x40000 up to 0.8.3) |
 | 0x04000000 | VRAM; display framebuffers at +0 and +0x88000 (480x272 RGBA8888, stride 512) |
 
 ## Savestates (`work/emulator/states/`)
@@ -56,6 +57,7 @@ the HD font looks at a higher rendering resolution; compare sheets offline inste
 A savestate holds the old EBOOT and loaded scripts. EBOOT-only changes: load the state, then
 `python tools/hotpatch.py <EBOOT.BIN of the state's build>` (saved next to each state as <state>.EBOOT.BIN; new patches go at the
 end of patches.apply_all so the cave layout stays). Archive or script changes still need a fresh boot.
+States made before 0.8.5 cannot be hot-patched to 0.8.5+: the cave shrank, so the chapter buffer moved.
 Running a state on a newer disc image also breaks chapters loaded afterwards: the game keeps the archive TOCs
 from boot, and the first 0x20 bytes of each file are XORed with a key from its TOC offset / size
 (tools/mps2.py), so a chapter whose size changed loads with a garbled header, none of its sub-scripts are

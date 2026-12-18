@@ -27,7 +27,9 @@ TR = os.path.join(ROOT, 'work', 'translation', 'en', 'scp')
 PARSE = 0x08883F08
 PARSE_CONT = 0x08883F10        # after addiu sp,-0x50 / sw ra,0x2c(sp) (same prologue as Elm3)
 SCRIPT_BUF = 0xE0000           # original bump buffer @0x08C315C0 (init 0x08882BF4): now SCDWMAP alone
-CHAPTER_BUF = 0xA0000          # new buffer (EBOOT bss) for the chapter script file
+CHAPTER_BUF = 0x70000          # new buffer (EBOOT bss) for the chapter script file: a multiple of 64 KB (the
+                               # loader's size check is one lui). Largest chapter SCD19 0x68880 (0.8.4). Comes
+                               # out of the game's heap like the cave; was 0xA0000 up to 0.8.3 (issue #2).
 NAME_TABLE = 0x089573C0        # script file name pointers; entry 0 = scdwmap.bin
 MSG_MAX = 2000                 # dst buffer 0x08DB81D4 is 0x800 bytes
 MARK, CONT = 0x7d, 0x7e
